@@ -1,0 +1,8 @@
+# MIMIC-CXR embedding TFRecords (scripts/data_assembly/assemble_mimic.py)
+tensorflow>=2.15
+# omics prototype pathway enrichment (scripts/interpretability/omics_interpretability.py)
+gseapy>=1.1
+seaborn>=0.13
+# figure scripts (figures/)
+openpyxl>=3.0
+lifelines>=0.27
